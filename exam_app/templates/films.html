@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block title %}ფილმების სია{% endblock %}
+
+{% block content %}
+    <h2> საყვარელი ფილმების სია 🎥</h2>
+    <ul>
+        {% for film in films %}
+            <li>{{ film }}</li>
+        {% empty %}
+            <li>             </li>
+        {% endfor %}
+    </ul>
+
+    <a href="{% url 'home' %}">⬅ დაბრუნდი მთავარზე</a>
+{% endblock %}
+
+
